@@ -1,0 +1,9 @@
+{
+  "name": "neattrim",
+  "version": "1.0.0",
+  "description": "Trim, compress, convert, caption and translate media from Claude. Connects the hosted Neattrim MCP server; jobs run on Neattrim's servers.",
+  "author": { "name": "Neattrim" },
+  "homepage": "https://neattrim.com/docs/mcp",
+  "license": "MIT",
+  "keywords": ["media", "video", "audio", "subtitles", "transcription", "mcp"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neattrim": {
+      "type": "http",
+      "url": "https://api.neattrim.com/mcp"
+    }
+  }
+}

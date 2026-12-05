@@ -1,0 +1,10 @@
+{
+  "name": "neattrim",
+  "version": "1.0.0",
+  "description": "Video, audio and image tools for Gemini CLI: trim, compress, convert, subtitle, transcribe, translate and clean up recordings. Jobs run on Neattrim's servers.",
+  "mcpServers": {
+    "neattrim": {
+      "httpUrl": "https://api.neattrim.com/mcp"
+    }
+  }
+}

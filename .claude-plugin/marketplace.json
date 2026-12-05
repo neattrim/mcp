@@ -1,0 +1,15 @@
+{
+  "name": "neattrim",
+  "owner": { "name": "Neattrim" },
+  "metadata": { "description": "Neattrim media tools for Claude Code" },
+  "plugins": [
+    {
+      "name": "neattrim",
+      "source": "./",
+      "description": "Trim, compress, convert, caption and translate media from Claude. Jobs run on Neattrim's servers.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["media", "video", "audio", "subtitles", "mcp"]
+    }
+  ]
+}
