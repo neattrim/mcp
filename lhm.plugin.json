@@ -4,7 +4,7 @@
   "cloudEndpoint": "https://api.neattrim.com/mcp",
   "description": "Neattrim gives your assistant video, audio and image tools: trim, compress, convert, subtitle, transcribe, translate and clean up recordings. Jobs run on Neattrim's servers.",
   "homepage": "https://neattrim.com/docs/mcp",
-  "identifier": "neattrim",
+  "identifier": "neattrim-mcp",
   "name": "Neattrim",
   "prompts": [],
   "resources": [
