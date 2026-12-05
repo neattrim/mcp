@@ -1,0 +1,10 @@
+{
+  "name": "neattrim-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neattrim gives your assistant video, audio and image tools: trim, compress, convert, subtitle, transcribe, translate and clean up recordings. Jobs run on Neattrim's servers.",
+  "homepage": "https://neattrim.com/docs/mcp",
+  "repository": { "type": "git", "url": "https://github.com/neattrim/mcp" },
+  "license": "MIT",
+  "keywords": ["mcp", "mcp-server", "video", "audio", "image", "transcription", "subtitles"]
+}
